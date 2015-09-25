@@ -6,7 +6,7 @@
 
 This program takes two arguments; the first being a plain text file with all placement groups of the files in brackets, and the second being a grid tree in JSON format. For example: 
 
-` python -i p2nhcv4.py ./testfiles/PGsPool26ForJack ./testfiles/grid-tree.json 
+` python -i p2nhcv4.py ./testfiles/PGsPool26 ./testfiles/grid-tree.json 
 `
 
 After this you will be shown statistics on the data such as mean, max and min values, variance and standard deviation. It does this for both placement groups on hosts and vice versa, and then asks if you want a histogram drawn which looks like this: ![](http://i.imgur.com/jlTAxBo.png)
